@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700;900&display=swap');
+
+:root {
+    --navy: #112233;
+    --navy-light: #1a3a5a;
+    --grey-dark: #333333;
+    --grey-light: #f4f4f4;
+    --silver: #e0e0e0;
+    --white: #ffffff;
+    --text-main: #222222;
+    --text-muted: #555555;
+    --border: #dddddd;
+}
+
+body { font-family: 'Outfit', sans-serif; line-height: 1.6; margin: 0; padding: 0; background: var(--white); color: var(--text-main); -webkit-font-smoothing: antialiased; }
+.container { width: 92%; max-width: 1200px; margin: auto; padding: 0; }
+
+/* Header & Navigation */
+header { background: var(--navy); color: var(--white); padding: 20px 0; border-bottom: 4px solid var(--grey-dark); position: sticky; top: 0; z-index: 1000; }
+.header-flex { display: flex; justify-content: space-between; align-items: center; }
+#branding .logo { font-size: 26px; font-weight: 900; color: var(--white); text-transform: uppercase; letter-spacing: 2px; }
+header nav ul { padding: 0; list-style: none; margin: 0; display: flex; gap: 30px; }
+header a { color: var(--white); text-decoration: none; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; }
+header a:hover { color: var(--silver); }
+
+/* Hero Section */
+.hero { background: linear-gradient(rgba(17, 34, 51, 0.85), rgba(17, 34, 51, 0.85)), url("https://metroguards.com.au/wp-content/uploads/2023/08/security-guard-melbourne.jpg") no-repeat center center/cover; padding: 140px 20px; text-align: center; color: var(--white); }
+.hero-title { font-size: 4.5em; text-transform: capitalize; font-weight: 900; margin-bottom: 10px; line-height: 1; color: var(--white); }
+.hero-subtitle { font-size: 1.4em; font-weight: 400; color: var(--silver); margin-bottom: 40px; text-transform: uppercase; letter-spacing: 1.5px; }
+.hero p { max-width: 800px; margin: 10px auto; font-size: 1.1em; opacity: 0.9; }
+
+/* Buttons */
+.btn { padding: 14px 36px; text-decoration: none; font-weight: 700; display: inline-block; cursor: pointer; transition: 0.3s; text-transform: uppercase; font-size: 14px; border: none; letter-spacing: 1px; }
+.btn-primary { background: var(--white); color: var(--navy); }
+.btn-primary:hover { background: var(--silver); transform: translateY(-3px); }
+
+/* Main Content Layer */
+.main-content { padding: 80px 0; }
+.section { margin-bottom: 100px; }
+h2 { font-size: 2.5em; font-weight: 900; color: var(--navy); margin-bottom: 40px; text-transform: uppercase; border-bottom: 2px solid var(--navy); display: inline-block; padding-bottom: 10px; }
+
+/* Service Cards */
+.services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+.service-item { background: var(--grey-light); padding: 50px 30px; border-top: 5px solid var(--navy); transition: 0.3s; text-align: center; }
+.service-item:hover { background: var(--white); box-shadow: 0 10px 30px rgba(0,0,0,0.1); transform: translateY(-5px); }
+.service-icon { font-size: 50px; color: var(--navy); margin-bottom: 25px; }
+.service-item h3 { font-size: 1.3em; margin: 0; font-weight: 800; color: var(--navy); }
+.service-item h3 a { color: inherit; text-decoration: none; }
+
+/* FAQ Accordion */
+.faq-accordion { max-width: 900px; margin: 0 auto; }
+.faq-item { background: var(--white); margin-bottom: 10px; border: 1px solid var(--border); }
+.faq-item h3 { padding: 20px 30px; margin: 0; cursor: pointer; font-size: 1.1em; font-weight: 700; display: flex; justify-content: space-between; align-items: center; color: var(--navy); }
+.faq-item h3 i { color: var(--navy); }
+.faq-item.active { border-left: 5px solid var(--navy); }
+.faq-item p { padding: 0 30px 20px 30px; color: var(--text-muted); display: none; }
+.faq-item.active p { display: block; }
+
+/* Footer */
+footer { background: var(--navy); color: var(--silver); padding: 80px 20px 40px 20px; }
+footer h3 { color: var(--white); margin-bottom: 25px; text-transform: uppercase; letter-spacing: 2px; }
+footer a { color: var(--white); text-decoration: none; }
+footer a:hover { color: var(--silver); }
+
+@media(max-width: 768px) {
+    .hero-title { font-size: 3em; }
+    h2 { font-size: 2em; }
+}
